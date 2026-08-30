@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CharacterTools",
+    "\\CharacterTools\\Classes",
+    "\\CharacterTools\\Classes\\ClassDisplays",
+    "\\CharacterTools\\Monsters",
+    "\\CharacterTools\\Monsters\\Easy",
+    "\\CharacterTools\\Monsters\\Hard",
+    "\\ItemTools"
+  ],
+  "SelectedNode": "\\CharacterTools\\Classes\\Player.cs",
+  "PreviewInSolutionExplorer": false
+}
