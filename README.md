@@ -20,25 +20,11 @@ The player explores a maze, encounters monsters, manages items, and participates
 
 ### Game Systems
 
-**Character System**
-
-Handles the player and character-specific functionality.
-
-**Combat System**
-
-Manages turn-based encounters between the player and monsters.
-
-**Monster System**
-
-Includes multiple enemies separated into easy, medium, and hard difficulty levels.
-
-**Item System**
-
-Includes health potions, health upgrades, weapon upgrades, traps, and flashbombs.
-
-**Maze System**
-
-Provides the exploration environment and manages the maze and its individual tiles.
+* **Character System** - Handles the player and character-specific functionality.
+* **Combat System** - Manages turn-based encounters between the player and monsters.
+* **Monster System** - Includes multiple enemies separated into easy, medium, and hard difficulty levels.
+* **Item System** - Includes health potions, health upgrades, weapon upgrades, traps, and flashbombs.
+* **Maze System** - Provides the exploration environment and manages the maze and its individual tiles.
 
 ## Technologies
 
