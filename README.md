@@ -68,6 +68,19 @@ dotnet run
 
 You can also open the `.sln` file in Visual Studio and run the project from there.
 
+## Testing and CI
+
+This project was later updated for **CSCI 4250: Software Engineering 1** to add unit tests and a continuous integration pipeline.
+
+* **Unit tests:** An xUnit test project in `Tests/` covers player stats, health potions, and upgrades.
+* **CI pipeline:** A GitHub Actions workflow (`.github/workflows/dotnet.yml`) builds the solution and runs the tests on every push and pull request to `main`.
+
+Run the tests locally:
+
+```bash
+dotnet test "1260 Adventure Game.sln"
+```
+
 ## Project Context
 
 This project was created during my freshman year of college as part of my CSCI 1260 coursework. Its primary purpose was to apply object-oriented programming principles while developing a larger program composed of multiple interacting systems.
