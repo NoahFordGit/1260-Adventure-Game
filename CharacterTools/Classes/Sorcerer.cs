@@ -164,7 +164,7 @@ namespace _1260_Adventure_Game
         public Sorcerer()
         {
             MaxHealth = 150;
-            CurrentHealth = 100;
+            CurrentHealth = 101;
             Damage = 20;
         }
     }
